@@ -1,0 +1,48 @@
+.price-compare-page { max-width: 1120px; min-height: 70vh; margin: 0 auto; padding: 64px 6% 86px; }
+.price-compare-intro { max-width: 720px; margin: 0 auto 24px; text-align: center; }
+.price-compare-intro h1 { margin: 9px 0; color: #203b30; font: 800 clamp(32px, 5vw, 48px)/1.08 "Manrope", sans-serif; letter-spacing: -.04em; }
+.price-compare-intro p, .price-results-heading p, .price-provider-roadmap p { color: #718078; font-size: 13px; line-height: 1.6; }
+.price-demo-banner { display: grid; gap: 5px; margin: 0 0 16px; padding: 13px 16px; border: 1px solid #ead6b5; border-radius: 10px; color: #785420; background: #fff9eb; font-size: 12px; line-height: 1.5; }
+.price-demo-banner strong { font-size: 13px; }
+.price-search-card { padding: 20px; border: 1px solid #e2e9df; border-radius: 14px; background: #fff; box-shadow: 0 12px 40px rgba(25, 45, 40, .06); }
+.price-kind-switch { display: flex; gap: 8px; margin: 0 0 16px; }
+.price-kind-switch button { padding: 9px 16px; border: 1px solid #d8e1d6; border-radius: 999px; color: #52665a; background: white; font: 700 12px "DM Sans", sans-serif; cursor: pointer; }
+.price-kind-switch button.active { color: white; border-color: #285c45; background: #285c45; }
+.price-search-card form { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); align-items: end; gap: 12px; }
+.price-search-card form label { display: grid; gap: 6px; color: #52665a; font-size: 10px; font-weight: 800; letter-spacing: .05em; }
+.price-search-card input, .price-search-card select { min-width: 0; height: 42px; padding: 0 10px; border: 1px solid #d8e1d6; border-radius: 7px; color: #20352d; background: #fbfcfa; font: 13px "DM Sans", sans-serif; }
+.price-search-button { min-height: 42px; padding: 10px 14px; border: 1px solid #285c45; border-radius: 7px; color: white; background: #285c45; font: 700 12px "DM Sans", sans-serif; cursor: pointer; }
+.price-search-button:disabled { opacity: .6; cursor: progress; }
+.price-compare-error { color: #a34135; font-size: 13px; }
+.price-results { margin-top: 34px; }
+.price-results-heading { display: flex; align-items: start; justify-content: space-between; gap: 16px; margin-bottom: 14px; }
+.price-results-heading h2, .price-provider-roadmap h2 { margin: 5px 0; color: #244b35; font: 800 23px "Manrope", sans-serif; }
+.price-results-heading p { margin: 4px 0; }
+.demo-chip, .best-price-chip { flex: 0 0 auto; padding: 6px 9px; border-radius: 999px; color: #785420; background: #fff1d1; font-size: 10px; font-weight: 800; }
+.price-offer-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+.price-offer-card { display: flex; flex-direction: column; align-items: flex-start; gap: 8px; padding: 16px; border: 1px solid #e1e8df; border-radius: 11px; background: white; }
+.price-offer-card.selected { border-color: #52836a; box-shadow: 0 0 0 2px #edf3e9; }
+.price-offer-top { display: flex; align-items: center; justify-content: space-between; width: 100%; gap: 6px; color: #718078; font-size: 10px; font-weight: 800; }
+.price-offer-card h3 { margin: 4px 0 0; color: #244b35; font-size: 15px; }
+.price-offer-card p, .price-offer-detail, .price-offer-unit { margin: 0; color: #718078; font-size: 11px; line-height: 1.5; }
+.price-offer-amount { margin-top: auto; color: #203b30; font: 800 22px "Manrope", sans-serif; }
+.price-offer-card > button { width: 100%; margin-top: 7px; padding: 10px; border: 1px solid #cbd9ce; border-radius: 7px; color: #285c45; background: white; font: 700 11px "DM Sans", sans-serif; cursor: pointer; }
+.price-offer-card.selected > button { color: white; border-color: #285c45; background: #285c45; }
+.selected-price-note, .price-provider-notice { color: #53665a; font-size: 12px; line-height: 1.6; }
+.price-provider-notice { padding: 11px 13px; border-radius: 8px; background: #f4f6f1; }
+.price-provider-roadmap { display: grid; grid-template-columns: 1.2fr 1fr; gap: 12px 24px; margin-top: 32px; padding: 20px; border: 1px solid #e2e9df; border-radius: 13px; background: #f9fbf7; }
+.price-provider-roadmap ul { display: grid; gap: 8px; margin: 0; padding: 0; list-style: none; }
+.price-provider-roadmap li { display: grid; gap: 3px; padding: 11px; border: 1px solid #e3e9e0; border-radius: 8px; background: white; }
+.price-provider-roadmap li strong { color: #285c45; font-size: 11px; }
+.price-provider-roadmap li span, .price-provider-roadmap small { color: #718078; font-size: 10px; line-height: 1.5; }
+.price-provider-roadmap small { grid-column: 1 / -1; }
+@media (max-width: 760px) {
+  .price-compare-page { padding: 42px 5% 64px; }
+  .price-search-card form { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .price-offer-grid { grid-template-columns: 1fr; }
+  .price-provider-roadmap { grid-template-columns: 1fr; }
+}
+@media (max-width: 430px) {
+  .price-search-card form { grid-template-columns: 1fr; }
+  .price-results-heading { flex-direction: column; }
+}

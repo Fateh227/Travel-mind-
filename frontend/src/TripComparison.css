@@ -1,0 +1,18 @@
+.trip-comparison { margin: 28px 0; padding: 28px; background: #fff; border: 1px solid #e2e9df; border-radius: 16px; box-shadow: 0 14px 30px rgba(25,45,40,.05); }
+.trip-comparison-heading { display: flex; align-items: flex-start; justify-content: space-between; gap: 20px; }
+.trip-comparison h3 { margin: 9px 0 7px; font: 800 clamp(23px,3vw,31px)/1.1 Manrope,sans-serif; }
+.trip-comparison-heading p { max-width: 680px; margin: 0; color: #718078; font-size: 12px; line-height: 1.7; }
+.comparison-state { padding: 8px 10px; color: #66766c; background: #eef2eb; border-radius: 999px; font-size: 9px; font-weight: 800; letter-spacing: 1px; white-space: nowrap; }
+.comparison-state.changed { color: #25533e; background: #dff0dd; }
+.comparison-table-wrap { overflow-x: auto; margin-top: 24px; }
+.trip-comparison table { width: 100%; min-width: 520px; border-collapse: collapse; font-size: 12px; }
+.trip-comparison th, .trip-comparison td { padding: 13px 14px; border-bottom: 1px solid #edf0e9; text-align: left; vertical-align: top; }
+.trip-comparison thead th { color: #65736a; background: #f6f8f3; font-size: 10px; letter-spacing: .8px; text-transform: uppercase; }
+.trip-comparison tbody th { width: 28%; color: #52645a; font-size: 11px; }
+.comparison-differences { display: grid; grid-template-columns: 1.3fr 1fr 1fr 1fr; gap: 15px; margin-top: 23px; }
+.comparison-differences > div { padding: 14px; background: #f7f9f5; border-radius: 10px; }
+.comparison-differences strong, .comparison-differences span { color: #1c5545; font-size: 10px; font-weight: 800; letter-spacing: .7px; text-transform: uppercase; }
+.comparison-differences p { margin: 7px 0 0; color: #718078; font-size: 11px; line-height: 1.55; }
+.comparison-estimate-note { margin: 16px 0 0; color: #718078; font-size: 11px; }
+@media (max-width: 800px) { .comparison-differences { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 520px) { .trip-comparison { padding: 21px; } .trip-comparison-heading { flex-direction: column; } .comparison-differences { grid-template-columns: 1fr; } }

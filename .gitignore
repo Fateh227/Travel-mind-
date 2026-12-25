@@ -1,0 +1,19 @@
+dist/
+node_modules/
+.pytest_cache/
+.DS_Store
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+*.db
+*.db-wal
+*.db-shm
+*.sqlite-wal
+*.sqlite-shm
+*.log
+*.pbf
+zip for gpt.zip
+/osm-data/
+/osm-import-work/
